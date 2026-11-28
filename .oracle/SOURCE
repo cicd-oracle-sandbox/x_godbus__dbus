@@ -1,0 +1,4 @@
+upstream: https://github.com/godbus/dbus
+commit: 6c78bb0fb5e46ca06c3f0660ef0229a0a8ea4e15
+license: BSD-2-Clause
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
